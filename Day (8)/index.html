@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Daily Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Daily Expense Tracker</h1>
+
+  <form id="expenseForm">
+    <input type="number" id="amount" placeholder="Amount" />
+    
+    <select id="category">
+      <option value="Food">Food</option>
+      <option value="Travel">Travel</option>
+      <option value="Bills">Bills</option>
+      <option value="Others">Others</option>
+    </select>
+
+    <input type="date" id="date" />
+    <input type="text" id="notes" placeholder="Notes (optional)" />
+
+    <button type="submit">Add Expense</button>
+    <p id="error"></p>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Amount</th>
+        <th>Category</th>
+        <th>Date</th>
+        <th>Notes</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="expenseTable"></tbody>
+  </table>
+
+ 
+  <div class="summary">
+    <h3>Summary</h3>
+    <p>Total: ₹<span id="total">0</span></p>
+    <p>Food: ₹<span id="foodTotal">0</span></p>
+    <p>Travel: ₹<span id="travelTotal">0</span></p>
+    <p>Bills: ₹<span id="billsTotal">0</span></p>
+    <p>Others: ₹<span id="othersTotal">0</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
